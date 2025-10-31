@@ -4,11 +4,11 @@ A Generalized Deep Entropy Scaling Architecture Framework to Predict Viscosities
 
 ```
 @article{fleck2025generalized,
-  title={A Generalized Deep Entropy Scaling Architecture Framework to Predict Viscosities},
-  author={Fleck M, Klenk T, Darouich S, Spera MBM, Hansen N.},
-  journal={ChemRxiv preprint chemrxiv-2025-jrjj9},
-  doi={doi:10.26434/chemrxiv-2025-jrjj9},
-  year={2025}
+  title={Generalized DeepONets for Viscosity Prediction Using Learned Entropy Scaling References},
+  author={Fleck, Maximilian and de Mendonca Spera, Marcelle Bruna and Darouich, Samir and Klenk, Timo and Hansen, Niels},
+  journal={Digital Discovery},
+  year={2025},
+  publisher={Royal Society of Chemistry}
 }
 ```
 
